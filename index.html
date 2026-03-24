@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citizen | Mechanical Precision</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar reveal">
+        <div class="logo">CITIZEN</div>
+        <div class="nav-links">
+            <a href="#mechanism">The Mechanism</a>
+            <a href="#craft">The Craft</a>
+            <a href="#specs">Specs</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Scroll Sequence Hero with Refined Text Overlays -->
+        <section id="hero-sequence" class="hero-sequence-container">
+            <div id="hero-loader" class="hero-loader">
+                <div class="loader-spinner"></div>
+                <p>Loading Precision...</p>
+            </div>
+            <div class="sticky-wrapper">
+                <canvas id="hero-canvas"></canvas>
+                <div id="hero-text-overlay" class="hero-text-overlay">
+                    <div class="feature-text pos-tl" data-start="0.05" data-end="0.25">
+                        <h1>Military <span class="accent">Precision</span></h1>
+                        <p class="subtitle">Rugged durability meets unparalleled tactical accuracy.</p>
+                    </div>
+                    <div class="feature-text pos-br" data-start="0.35" data-end="0.55">
+                        <h1>Automatic <span class="accent">Self-Wind</span></h1>
+                        <p class="subtitle">Engineered to harvest energy from your every movement.</p>
+                    </div>
+                    <div class="feature-text pos-bl" data-start="0.65" data-end="0.9">
+                        <h1>Engineered <span class="accent">Luxury</span></h1>
+                        <p class="subtitle">A fusion of avant-garde design and mechanical perfection.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-instruction">Scroll to discover</div>
+        </section>
+
+        <section id="mechanism" class="full-screen-section sticky-parent">
+            <div class="sticky-content">
+                <div class="content-wrapper split">
+                    <div class="text-block reveal slide-left">
+                        <h2 class="section-title">The <span class="accent">Mechanism</span></h2>
+                        <p>Our Automatic Self-Wind movement is a symphony of 142 individual components working in perfect harmony. No batteries. No electronics. Just pure mathematical precision.</p>
+                    </div>
+                    <div class="image-block reveal slide-right">
+                        <img src="assets/sport-watch.png" alt="Macro Detail Gears" class="parallax" data-speed="0.1">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="craft" class="features-grid-section">
+            <div class="grid-layout">
+                <div class="grid-item large reveal slide-up">
+                    <img src="assets/business-watch.png" alt="Business Style">
+                    <div class="grid-overlay">
+                        <h3>Built for Business</h3>
+                        <p>A matte black finish that commands respect in the boardroom.</p>
+                    </div>
+                </div>
+                <div class="grid-item reveal slide-up delay-1">
+                    <div class="card spec-card">
+                        <span class="spec-label">Guaranteed</span>
+                        <h4 class="accent">12 Months</h4>
+                        <p>Precision movement certified for year-round reliability.</p>
+                    </div>
+                </div>
+                <div class="grid-item reveal slide-up delay-2">
+                    <div class="card spec-card">
+                        <span class="spec-label">Power</span>
+                        <h4 class="accent">Automatic</h4>
+                        <p>Powered by the natural motion of your wrist.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="pricing-section">
+            <div class="pricing-wrapper reveal slide-up">
+                <div class="pricing-header">
+                    <h2 class="section-title">Experience <span class="accent">Citizen</span></h2>
+                    <p class="pricing-price">$499 <span class="pricing-tag">Limited Edition</span></p>
+                </div>
+                <div class="pricing-details">
+                    <div class="detail-row">
+                        <span>Movement</span>
+                        <span>Automatic Self-Wind</span>
+                    </div>
+                    <div class="detail-row">
+                        <span>Materials</span>
+                        <span>Matte Black Steel, Hardlex Mirror</span>
+                    </div>
+                    <div class="detail-row">
+                        <span>Guarantee</span>
+                        <span>12-Month Mechanical Warranty</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="masonry-section">
+            <div class="masonry-grid">
+                <div class="masonry-item reveal fade-in">
+                    <img src="assets/business-watch.png" alt="Business">
+                </div>
+                <div class="masonry-item reveal fade-in delay-1">
+                    <img src="assets/sport-watch.png" alt="Outdoor">
+                </div>
+                <div class="masonry-item reveal fade-in delay-2">
+                    <img src="assets/casual-watch.png" alt="Strap Detail">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="reveal fade-in">
+        <div class="footer-logo">CITIZEN</div>
+        <p>&copy; 2026. Designed with Precision.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
